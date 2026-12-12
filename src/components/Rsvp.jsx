@@ -57,7 +57,7 @@ export default function Rsvp() {
       <Reveal className="container rsvp">
         <h2 className="title center">Kindly Reply</h2>
         <Divider />
-        <p className="rsvp__intro center">We would be honoured to have you with us. Kindly let us know if you can attend.</p>
+        <p className="rsvp__intro center">We would be honoured to have you with us.</p>
         {status === 'success' ? (
           <div className="rsvp__done center" role="status">
             <p className="rsvp__thanks">Thank you, {f.name.trim().split(' ')[0] || 'dear guest'}.</p>
